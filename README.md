@@ -6,7 +6,9 @@ Mesa de trabajo donde la norma y la vida se ponen lado a lado. Doctorado en Dise
 >
 > **Ninguna prueba con personas sin el aval del comité de ética.**
 
-**Repositorio:** https://github.com/hectorfabiotorresc/fronteras-v1 (privado).
+**Página para probarla:** https://hectorfabiotorresc.github.io/fronteras-v1/
+
+**Repositorio:** https://github.com/hectorfabiotorresc/fronteras-v1 (público desde el 2026-11-30).
 
 ## Abrir
 ```bash

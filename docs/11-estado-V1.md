@@ -40,7 +40,7 @@ La plataforma está construida y probada con datos de EJEMPLO. **No está lista 
 6. **Cifras del caso** que no coinciden entre borradores: veredas incorporadas en 1999, número de veredas, tiempos de viaje.
 7. **Ruta de acompañamiento** para la categoría 10 y teléfonos del equipo, en la guía.
 8. **Equipos:** tabletas con Chrome o Edge, clave del equipo custodiada por el investigador, jornada de prueba sin conexión.
-9. **Publicar la plataforma** en una dirección HTTPS de la universidad, o servirla desde un portátil del equipo.
+9. **Dirección de la plataforma:** ya está publicada en https://hectorfabiotorresc.github.io/fronteras-v1/ (GitHub Pages, pública). Para el campo conviene decidir si se queda ahí o pasa a un servidor de la universidad.
 10. **Revisar las decisiones** tomadas sin preguntar: metas y umbrales, sección 14 de la planeación, fórmula del índice, visibilidad de los mapas, arquitectura.
 11. **Bibliografía:** añadir Ayre y Scally (2014) y Lynn (1986).
 

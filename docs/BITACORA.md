@@ -359,3 +359,14 @@ Un agente que no participó en la construcción auditó la versión 0.5.0. El in
   - no guarda la aplicación para usarla sin conexión.
 - **Los datos** quedan en el navegador de quien la abre. Sirve para probar, no para campo.
 - **Verificación:** la entrada se probó en local, envuelta como la envuelve el visor: arrancó, mostró el mapa base y activó el plano real. **No se pudo comprobar dentro de claude.ai:** el navegador integrado no abre ese sitio.
+
+## 2026-11-30 · Repositorio público y página en GitHub Pages (pedido del investigador: «No dejar privado para poder ver»)
+
+- **Página:** https://hectorfabiotorresc.github.io/fronteras-v1/
+- **Repositorio:** https://github.com/hectorfabiotorresc/fronteras-v1, ahora **público**.
+- **Qué quedó a la vista de cualquiera:** el código, todos los documentos (incluida esta bitácora y la auditoría), los tres mapas de la tesis sin fuente verificada, el mapa base y los límites descargados.
+- **Qué no:** datos de participantes no hay ninguno; los registros son de EJEMPLO. Los datos que alguien registre en la página se quedan en su propio navegador.
+- **Cuidado:** en la página cualquiera puede entrar con cualquier rol, porque no hay invitaciones creadas. Sirve para probar y mostrar. Antes de usarla con personas hay que crear las invitaciones, activar el cifrado en cada equipo y tener el aval ético.
+- **Verificación:** la página y sus archivos responden (código, estilos, mapa base, límites e imágenes). No se pudo abrir en el navegador integrado, que no admite ese sitio; no hay rutas absolutas en el código, así que funciona igual que en local.
+- **Para volver atrás:** en GitHub, Settings → General → Change repository visibility. Lo que ya se haya copiado o indexado mientras fue público no se puede retirar.
+- Se añadió `.nojekyll` para que GitHub sirva los archivos tal como están.
