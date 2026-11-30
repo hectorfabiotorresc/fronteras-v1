@@ -1,0 +1,11 @@
+{
+  "name": "Fronteras V1",
+  "short_name": "Fronteras",
+  "description": "Prototipo-Fronteras V1: la norma y la vida lado a lado.",
+  "lang": "es-CO",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f4f1",
+  "theme_color": "#14161a",
+  "icons": [{ "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='2' width='36' height='36' rx='8' fill='%23ffffff'/%3E%3C/svg%3E", "sizes": "any", "type": "image/svg+xml" }]
+}

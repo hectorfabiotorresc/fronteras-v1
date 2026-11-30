@@ -1,0 +1,88 @@
+{
+  "EJEMPLO": "EJEMPLO. Datos ficticios para mostrar el modelo de datos. No representan el territorio, ni sus límites, ni sus veredas, ni cifras reales (CLAUDE.md, regla 6).",
+  "aviso": "EJEMPLO. Datos ficticios para mostrar el modelo de datos. No representan el territorio, ni sus límites, ni sus veredas, ni cifras reales (CLAUDE.md, regla 6).",
+  "formula": "docs/07-accesibilidad.md",
+  "indice": [
+    {
+      "localidad": "SD",
+      "sesion": "SD-S01",
+      "grupo": "G2",
+      "ejemplo": true,
+      "servicio": "Mercado",
+      "epoca": "seca",
+      "origenDato": "declarado",
+      "tSamana": null,
+      "tNorcasia": 45,
+      "cSamana": null,
+      "cNorcasia": 12000,
+      "asimetriaTiempo": null,
+      "asimetriaCosto": null,
+      "registros": [
+        "ACC-005"
+      ],
+      "nSamana": 0,
+      "nNorcasia": 1
+    },
+    {
+      "localidad": "SD",
+      "sesion": "SD-S01",
+      "grupo": "G1",
+      "ejemplo": true,
+      "servicio": "Salud",
+      "epoca": "lluvias",
+      "origenDato": "declarado",
+      "tSamana": 280,
+      "tNorcasia": null,
+      "cSamana": 60000,
+      "cNorcasia": null,
+      "asimetriaTiempo": null,
+      "asimetriaCosto": null,
+      "registros": [
+        "ACC-003"
+      ],
+      "nSamana": 1,
+      "nNorcasia": 0
+    },
+    {
+      "localidad": "SD",
+      "sesion": "SD-S01",
+      "grupo": "G1",
+      "ejemplo": true,
+      "servicio": "Salud",
+      "epoca": "seca",
+      "origenDato": "declarado",
+      "tSamana": 200,
+      "tNorcasia": 40,
+      "cSamana": 50000,
+      "cNorcasia": 10000,
+      "asimetriaTiempo": 5,
+      "asimetriaCosto": 5,
+      "registros": [
+        "ACC-001",
+        "ACC-002"
+      ],
+      "nSamana": 1,
+      "nNorcasia": 1
+    },
+    {
+      "localidad": "SD",
+      "sesion": "SD-S01",
+      "grupo": "G2",
+      "ejemplo": true,
+      "servicio": "Trámites",
+      "epoca": "seca",
+      "origenDato": "declarado",
+      "tSamana": 210,
+      "tNorcasia": null,
+      "cSamana": 50000,
+      "cNorcasia": null,
+      "asimetriaTiempo": null,
+      "asimetriaCosto": null,
+      "registros": [
+        "ACC-004"
+      ],
+      "nSamana": 1,
+      "nNorcasia": 0
+    }
+  ]
+}

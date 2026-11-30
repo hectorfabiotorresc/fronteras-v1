@@ -1,0 +1,13 @@
+# Integración continua: corre las pruebas en cada envío. Solo usa datos de EJEMPLO.
+name: pruebas
+on: [push, pull_request]
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node tests/run.mjs
+      - run: node tipos/modelo.ts

@@ -1,0 +1,47 @@
+{
+  "fuente": "OpenStreetMap (openstreetmap.org), por la interfaz Overpass",
+  "licencia": "Open Database License (ODbL) 1.0. Atribución obligatoria: © colaboradores de OpenStreetMap. Si se publica una base de datos derivada, debe compartirse con la misma licencia.",
+  "estado": "NO OFICIAL. Datos hechos por voluntarios: sirven de mapa base de trabajo. Se reemplazan por la cartografía del IGAC cuando esté disponible (PL Mapas).",
+  "datosAl": "2026-11-30T21:12:05Z",
+  "sistema": "EPSG:4326 (WGS 84), longitud y latitud en grados",
+  "caja": [
+    -75.15,
+    5.3,
+    -74.72,
+    5.77
+  ],
+  "extensionDeLosDatos": [
+    -75.20359,
+    5.16965,
+    -74.55394,
+    6.06923
+  ],
+  "consulta": "[out:json][timeout:180][bbox:5.30,-75.15,5.77,-74.72];(way[\"waterway\"~\"^(river|stream|canal)$\"];way[\"natural\"=\"water\"];relation[\"natural\"=\"water\"];way[\"highway\"][\"highway\"!~\"^(footway|steps|service|construction|proposed|platform|corridor|elevator)$\"];node[\"place\"~\"^(city|town|village|hamlet|isolated_dwelling|locality|suburb|neighbourhood)$\"];node[\"natural\"=\"peak\"];);out geom;",
+  "contenido": "Hidrografía, cuerpos de agua, vías y caminos, lugares con nombre y cerros. Sin límites administrativos.",
+  "capas": [
+    {
+      "id": "agua",
+      "archivo": "agua.geojson",
+      "elementos": 80,
+      "conNombre": 5
+    },
+    {
+      "id": "hidrografia",
+      "archivo": "hidrografia.geojson",
+      "elementos": 387,
+      "conNombre": 299
+    },
+    {
+      "id": "vias",
+      "archivo": "vias.geojson",
+      "elementos": 1327,
+      "conNombre": 471
+    },
+    {
+      "id": "lugares",
+      "archivo": "lugares.geojson",
+      "elementos": 709,
+      "conNombre": 709
+    }
+  ]
+}

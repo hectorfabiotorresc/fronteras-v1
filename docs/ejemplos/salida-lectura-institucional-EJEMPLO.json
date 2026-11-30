@@ -1,0 +1,864 @@
+{
+  "EJEMPLO": "EJEMPLO. Datos ficticios para mostrar el modelo de datos. No representan el territorio, ni sus límites, ni sus veredas, ni cifras reales (CLAUDE.md, regla 6).",
+  "tipo": "Lectura institucional — solo material autorizado como público",
+  "generado": "(fecha de la exportación)",
+  "normativo": [
+    {
+      "ejemplo": true,
+      "documento": "EJEMPLO — documento ficticio",
+      "autoridad": "EJEMPLO — autoridad ficticia",
+      "archivo": "ejemplo.geojson",
+      "submapa": "N2",
+      "nombre": "Límite municipal (EJEMPLO)",
+      "fecha": "2000-01-01",
+      "articulo": "Art. 0 (EJEMPLO)",
+      "escala": "Municipal",
+      "geometria": {
+        "tipo": "linea",
+        "puntos": [
+          [
+            420,
+            0
+          ],
+          [
+            440,
+            90
+          ],
+          [
+            410,
+            180
+          ],
+          [
+            455,
+            270
+          ],
+          [
+            430,
+            360
+          ],
+          [
+            470,
+            460
+          ],
+          [
+            450,
+            560
+          ]
+        ]
+      },
+      "dice": "EJEMPLO: la línea separa dos municipios ficticios.",
+      "id": "N2-001",
+      "creado": {
+        "por": {
+          "codigo": "EQ-INV",
+          "rol": "investigador"
+        },
+        "ts": "2026-09-01T08:07:00.000Z",
+        "sesion": null
+      }
+    },
+    {
+      "ejemplo": true,
+      "documento": "EJEMPLO — documento ficticio",
+      "autoridad": "EJEMPLO — autoridad ficticia",
+      "archivo": "ejemplo.geojson",
+      "submapa": "N2",
+      "nombre": "Límite de corregimiento (EJEMPLO)",
+      "fecha": "2000-01-01",
+      "articulo": "Art. 1 (EJEMPLO)",
+      "escala": "Corregimental",
+      "geometria": {
+        "tipo": "linea",
+        "puntos": [
+          [
+            0,
+            300
+          ],
+          [
+            120,
+            290
+          ],
+          [
+            230,
+            320
+          ],
+          [
+            330,
+            300
+          ],
+          [
+            432,
+            330
+          ]
+        ]
+      },
+      "dice": "EJEMPLO: divide dos corregimientos ficticios.",
+      "id": "N2-002",
+      "creado": {
+        "por": {
+          "codigo": "EQ-INV",
+          "rol": "investigador"
+        },
+        "ts": "2026-09-01T08:14:00.000Z",
+        "sesion": null
+      }
+    },
+    {
+      "ejemplo": true,
+      "documento": "EJEMPLO — documento ficticio",
+      "autoridad": "EJEMPLO — autoridad ficticia",
+      "archivo": "ejemplo.geojson",
+      "submapa": "N3",
+      "nombre": "Área protegida (EJEMPLO)",
+      "fecha": "2005-01-01",
+      "articulo": "Resolución 0 (EJEMPLO)",
+      "escala": "Nacional",
+      "geometria": {
+        "tipo": "area",
+        "puntos": [
+          [
+            60,
+            400
+          ],
+          [
+            210,
+            380
+          ],
+          [
+            260,
+            470
+          ],
+          [
+            150,
+            540
+          ],
+          [
+            40,
+            520
+          ]
+        ]
+      },
+      "dice": "EJEMPLO: zona donde la norma restringe usos.",
+      "id": "N3-001",
+      "creado": {
+        "por": {
+          "codigo": "EQ-INV",
+          "rol": "investigador"
+        },
+        "ts": "2026-09-01T08:21:00.000Z",
+        "sesion": null
+      }
+    },
+    {
+      "ejemplo": true,
+      "documento": "EJEMPLO — documento ficticio",
+      "autoridad": "EJEMPLO — autoridad ficticia",
+      "archivo": "ejemplo.geojson",
+      "submapa": "N4",
+      "nombre": "Puesto de salud oficial (EJEMPLO)",
+      "fecha": "2010-01-01",
+      "articulo": "Folio 0 (EJEMPLO)",
+      "escala": "Municipal",
+      "geometria": {
+        "tipo": "punto",
+        "puntos": [
+          [
+            180,
+            160
+          ]
+        ]
+      },
+      "dice": "EJEMPLO: la norma lo da por prestador para todo el corregimiento.",
+      "id": "N4-001",
+      "creado": {
+        "por": {
+          "codigo": "EQ-INV",
+          "rol": "investigador"
+        },
+        "ts": "2026-09-01T08:28:00.000Z",
+        "sesion": null
+      }
+    },
+    {
+      "ejemplo": true,
+      "documento": "EJEMPLO — documento ficticio",
+      "autoridad": "EJEMPLO — autoridad ficticia",
+      "archivo": "ejemplo.geojson",
+      "submapa": "N4",
+      "nombre": "Sede de trámites (EJEMPLO)",
+      "fecha": "2010-01-01",
+      "articulo": "Folio 1 (EJEMPLO)",
+      "escala": "Municipal",
+      "geometria": {
+        "tipo": "punto",
+        "puntos": [
+          [
+            90,
+            60
+          ]
+        ]
+      },
+      "dice": "EJEMPLO: única sede de trámites del municipio ficticio.",
+      "id": "N4-002",
+      "creado": {
+        "por": {
+          "codigo": "EQ-INV",
+          "rol": "investigador"
+        },
+        "ts": "2026-09-01T08:35:00.000Z",
+        "sesion": null
+      }
+    },
+    {
+      "ejemplo": true,
+      "documento": "EJEMPLO — documento ficticio",
+      "autoridad": "EJEMPLO — autoridad ficticia",
+      "archivo": "ejemplo.geojson",
+      "submapa": "N1",
+      "nombre": "Delimitación anterior (EJEMPLO)",
+      "fecha": "1999-01-01",
+      "articulo": "Art. 0 (EJEMPLO)",
+      "escala": "Departamental",
+      "geometria": {
+        "tipo": "linea",
+        "puntos": [
+          [
+            300,
+            0
+          ],
+          [
+            330,
+            140
+          ],
+          [
+            300,
+            260
+          ],
+          [
+            360,
+            380
+          ],
+          [
+            340,
+            560
+          ]
+        ]
+      },
+      "dice": "EJEMPLO: trazado anterior de un límite ficticio.",
+      "id": "N1-001",
+      "creado": {
+        "por": {
+          "codigo": "EQ-INV",
+          "rol": "investigador"
+        },
+        "ts": "2026-09-01T08:42:00.000Z",
+        "sesion": null
+      }
+    }
+  ],
+  "marcas": [
+    {
+      "ejemplo": true,
+      "sesion": "SD-S01",
+      "submapa": "S01",
+      "categoria": 1,
+      "pregunta": 2,
+      "grupo": "G1",
+      "tipoMarca": "linea",
+      "relato": "[EJEMPLO] Para ir al puesto de salud usamos el camino de abajo; por la vía oficial se demora el doble.",
+      "zona": {
+        "tipo": "celda",
+        "valor": "B3"
+      },
+      "geometria": {
+        "tipo": "linea",
+        "puntos": [
+          [
+            230,
+            250
+          ],
+          [
+            200,
+            220
+          ],
+          [
+            190,
+            180
+          ]
+        ]
+      },
+      "visibilidad": "publico",
+      "dimension": "vivida",
+      "id": "SD-S01-S01-G1-M01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "SD-S01",
+      "submapa": "S02",
+      "categoria": 2,
+      "pregunta": 3,
+      "grupo": "G1",
+      "tipoMarca": "area",
+      "relato": "[EJEMPLO] El nacimiento de agua que cuidamos entre las dos veredas.",
+      "zona": {
+        "tipo": "lugar",
+        "valor": "El Nacimiento (EJEMPLO)"
+      },
+      "geometria": {
+        "tipo": "area",
+        "puntos": [
+          [
+            120,
+            420
+          ],
+          [
+            170,
+            410
+          ],
+          [
+            180,
+            450
+          ],
+          [
+            130,
+            460
+          ]
+        ]
+      },
+      "visibilidad": "publico",
+      "dimension": "vivida",
+      "id": "SD-S01-S02-G1-M01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "SD-S01",
+      "submapa": "S03",
+      "categoria": 3,
+      "pregunta": 4,
+      "grupo": "G2",
+      "tipoMarca": "linea",
+      "relato": "[EJEMPLO] El cacao sale todo hacia el otro municipio, allá está quien compra.",
+      "zona": {
+        "tipo": "relacion",
+        "valor": "Zona de cultivo (EJEMPLO) → Mercado vecino (EJEMPLO)"
+      },
+      "geometria": {
+        "tipo": "linea",
+        "puntos": [
+          [
+            150,
+            300
+          ],
+          [
+            300,
+            280
+          ],
+          [
+            600,
+            260
+          ]
+        ]
+      },
+      "visibilidad": "publico",
+      "dimension": "sistemica",
+      "id": "SD-S01-S03-G2-M01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "BE-S01",
+      "submapa": "S04",
+      "categoria": 4,
+      "pregunta": 2,
+      "grupo": "G1",
+      "tipoMarca": "frontera",
+      "relato": "[EJEMPLO] Nuestro territorio llega hasta el río y la loma; de ahí para allá ya es otra gente.",
+      "zona": {
+        "tipo": "lugar",
+        "valor": "Frontera propia G1 (EJEMPLO)"
+      },
+      "geometria": {
+        "tipo": "area",
+        "puntos": [
+          [
+            200,
+            120
+          ],
+          [
+            520,
+            100
+          ],
+          [
+            600,
+            260
+          ],
+          [
+            540,
+            420
+          ],
+          [
+            260,
+            440
+          ],
+          [
+            170,
+            300
+          ]
+        ]
+      },
+      "visibilidad": "publico",
+      "dimension": "vivida",
+      "id": "BE-S01-S04-G1-M01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "BE-S01",
+      "submapa": "S04",
+      "categoria": 4,
+      "pregunta": 2,
+      "grupo": "G2",
+      "tipoMarca": "frontera",
+      "relato": "[EJEMPLO] Para nosotros el territorio es más pequeño: termina en la quebrada.",
+      "zona": {
+        "tipo": "lugar",
+        "valor": "Frontera propia G2 (EJEMPLO)"
+      },
+      "geometria": {
+        "tipo": "area",
+        "puntos": [
+          [
+            240,
+            160
+          ],
+          [
+            430,
+            150
+          ],
+          [
+            460,
+            300
+          ],
+          [
+            400,
+            380
+          ],
+          [
+            250,
+            360
+          ]
+        ]
+      },
+      "visibilidad": "publico",
+      "dimension": "vivida",
+      "id": "BE-S01-S04-G2-M01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "BE-S01",
+      "submapa": "S07",
+      "categoria": 7,
+      "pregunta": 1,
+      "grupo": "G2",
+      "tipoMarca": "punto",
+      "relato": "[EJEMPLO] A este cerro le decimos «El Mirador», en el mapa oficial no tiene nombre.",
+      "zona": {
+        "tipo": "lugar",
+        "valor": "El Mirador (EJEMPLO)"
+      },
+      "geometria": {
+        "tipo": "punto",
+        "puntos": [
+          [
+            620,
+            140
+          ]
+        ]
+      },
+      "visibilidad": "publico",
+      "dimension": "vivida",
+      "id": "BE-S01-S07-G2-M01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "NO-S01",
+      "submapa": "S08",
+      "categoria": 8,
+      "pregunta": 5,
+      "grupo": "G1",
+      "tipoMarca": "area",
+      "relato": "[EJEMPLO] Por esta zona no pasa nadie de la alcaldía; acá el municipio no llega.",
+      "zona": {
+        "tipo": "celda",
+        "valor": "G5"
+      },
+      "geometria": {
+        "tipo": "area",
+        "puntos": [
+          [
+            620,
+            360
+          ],
+          [
+            740,
+            350
+          ],
+          [
+            760,
+            450
+          ],
+          [
+            640,
+            470
+          ]
+        ]
+      },
+      "visibilidad": "publico",
+      "dimension": "mediacion",
+      "id": "NO-S01-S08-G1-M01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "NO-S01",
+      "submapa": "S08",
+      "categoria": 8,
+      "pregunta": 5,
+      "grupo": "G2",
+      "tipoMarca": "area",
+      "relato": "[EJEMPLO] Sí vienen de la alcaldía, pero solo de vez en cuando.",
+      "zona": {
+        "tipo": "celda",
+        "valor": "G5"
+      },
+      "geometria": {
+        "tipo": "area",
+        "puntos": [
+          [
+            630,
+            370
+          ],
+          [
+            730,
+            365
+          ],
+          [
+            745,
+            440
+          ],
+          [
+            650,
+            455
+          ]
+        ]
+      },
+      "visibilidad": "publico",
+      "dimension": "mediacion",
+      "id": "NO-S01-S08-G2-M01",
+      "fecha_registro": "2026-09-01"
+    }
+  ],
+  "fichas": [
+    {
+      "ejemplo": true,
+      "sesion": "SD-S01",
+      "fecha": "2026-09-12",
+      "lugar": "Salón comunal (EJEMPLO)",
+      "actores": "G1, G2",
+      "normativo": "N4-001",
+      "marcas": [
+        "SD-S01-S01-G1-M01"
+      ],
+      "vivido": "Ruta real al puesto de salud",
+      "lectura": "tension",
+      "descripcion": "[EJEMPLO] La norma asigna el puesto como prestador de todo el corregimiento; el grupo describe que llegar toma el doble por la vía oficial.",
+      "intensidad": "alta",
+      "alcance": "extendido",
+      "decisionDiseno": "Registrar tiempo real junto al prestador asignado",
+      "version": "V2",
+      "zona": {
+        "tipo": "celda",
+        "valor": "B3"
+      },
+      "categorias": [
+        1
+      ],
+      "dimensiones": [
+        "vivida",
+        "sistemica"
+      ],
+      "lecturaDe": "comunitaria",
+      "id": "SD-S01-F01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "SD-S01",
+      "fecha": "2026-09-12",
+      "lugar": "Salón comunal (EJEMPLO)",
+      "actores": "G1",
+      "normativo": "N3-001",
+      "marcas": [
+        "SD-S01-S02-G1-M01"
+      ],
+      "vivido": "Nacimiento cuidado por dos veredas",
+      "lectura": "apropiacion",
+      "descripcion": "[EJEMPLO] Dentro del área protegida, las veredas mantienen un acuerdo propio de cuidado.",
+      "intensidad": "baja",
+      "alcance": "localizado",
+      "decisionDiseno": "Campo de acuerdos comunitarios en la ficha",
+      "version": "V2",
+      "zona": {
+        "tipo": "lugar",
+        "valor": "El Nacimiento (EJEMPLO)"
+      },
+      "categorias": [
+        2
+      ],
+      "dimensiones": [
+        "vivida"
+      ],
+      "lecturaDe": "comunitaria",
+      "id": "SD-S01-F03",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "SD-S01",
+      "fecha": "2026-09-12",
+      "lugar": "Salón comunal (EJEMPLO)",
+      "actores": "G2",
+      "normativo": "N2-001",
+      "marcas": [
+        "SD-S01-S03-G2-M01"
+      ],
+      "vivido": "Circuito del cacao",
+      "lectura": "tension",
+      "descripcion": "[EJEMPLO] El límite municipal corta el circuito de venta del cacao.",
+      "intensidad": "media",
+      "alcance": "extendido",
+      "decisionDiseno": "",
+      "version": "V2",
+      "zona": {
+        "tipo": "celda",
+        "valor": "E4"
+      },
+      "categorias": [
+        3
+      ],
+      "dimensiones": [
+        "sistemica"
+      ],
+      "lecturaDe": "comunitaria",
+      "id": "SD-S01-F04",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "BE-S01",
+      "fecha": "2026-10-03",
+      "lugar": "Institución educativa (EJEMPLO)",
+      "actores": "G1, G2",
+      "normativo": "N2-001",
+      "marcas": [
+        "BE-S01-S04-G1-M01",
+        "BE-S01-S04-G2-M01"
+      ],
+      "vivido": "Dos fronteras propias distintas",
+      "lectura": "tension",
+      "descripcion": "[EJEMPLO] Las dos fronteras propias cruzan el límite municipal, cada una de forma distinta. Se conservan ambas.",
+      "intensidad": "alta",
+      "alcance": "extendido",
+      "decisionDiseno": "Mostrar fronteras de todos los grupos superpuestas",
+      "version": "V2",
+      "zona": {
+        "tipo": "celda",
+        "valor": "E3"
+      },
+      "categorias": [
+        4
+      ],
+      "dimensiones": [
+        "vivida"
+      ],
+      "lecturaDe": "comunitaria",
+      "id": "BE-S01-F01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "BE-S01",
+      "fecha": "2026-10-03",
+      "lugar": "Institución educativa (EJEMPLO)",
+      "actores": "G2",
+      "normativo": null,
+      "marcas": [
+        "BE-S01-S07-G2-M01"
+      ],
+      "vivido": "Nombre propio de un cerro",
+      "lectura": "omision",
+      "descripcion": "[EJEMPLO] El cerro tiene nombre comunitario y no aparece en el mapa oficial.",
+      "intensidad": "baja",
+      "alcance": "localizado",
+      "decisionDiseno": "",
+      "version": "V2",
+      "zona": {
+        "tipo": "lugar",
+        "valor": "El Mirador (EJEMPLO)"
+      },
+      "categorias": [
+        7
+      ],
+      "dimensiones": [
+        "vivida"
+      ],
+      "lecturaDe": "comunitaria",
+      "id": "BE-S01-F02",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "NO-S01",
+      "fecha": "2026-11-20",
+      "lugar": "Casa de la cultura (EJEMPLO)",
+      "actores": "G1",
+      "normativo": "N4-002",
+      "marcas": [
+        "NO-S01-S08-G1-M01"
+      ],
+      "vivido": "Zona de ausencia institucional",
+      "lectura": "tension",
+      "descripcion": "[EJEMPLO] La norma da por cubierta la zona; el grupo la vive como vacío.",
+      "intensidad": "alta",
+      "alcance": "localizado",
+      "decisionDiseno": "",
+      "version": "V2",
+      "zona": {
+        "tipo": "celda",
+        "valor": "G5"
+      },
+      "categorias": [
+        8
+      ],
+      "dimensiones": [
+        "mediacion"
+      ],
+      "lecturaDe": "comunitaria",
+      "id": "NO-S01-F01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "sesion": "NO-S01",
+      "fecha": "2026-11-20",
+      "lugar": "Casa de la cultura (EJEMPLO)",
+      "actores": "G2",
+      "normativo": "N4-002",
+      "marcas": [
+        "NO-S01-S08-G2-M01"
+      ],
+      "vivido": "Presencia institucional ocasional",
+      "lectura": "correspondencia",
+      "descripcion": "[EJEMPLO] Para G2 la alcaldía sí llega a la zona, aunque de vez en cuando: coincide con lo que dice la norma. G1 la lee como choque. Se conservan las dos fichas.",
+      "intensidad": "media",
+      "alcance": "localizado",
+      "decisionDiseno": "Dejar ver en la matriz dos lecturas de la misma zona",
+      "version": "V2",
+      "zona": {
+        "tipo": "celda",
+        "valor": "G5"
+      },
+      "categorias": [
+        8
+      ],
+      "dimensiones": [
+        "mediacion"
+      ],
+      "lecturaDe": "comunitaria",
+      "id": "NO-S01-F02",
+      "fecha_registro": "2026-09-01"
+    }
+  ],
+  "variables": [
+    {
+      "ejemplo": true,
+      "nombreComunitario": "[EJEMPLO] El camino que sí usamos",
+      "comoReconocer": "[EJEMPLO] Cuando la gente prefiere una ruta que no figura y le ahorra tiempo",
+      "lectura": "omision",
+      "fichas": [
+        "SD-S01-F01"
+      ],
+      "sesionOrigen": "SD-S01",
+      "dimension": "sistemica",
+      "categoria": 1,
+      "linaje": [],
+      "id": "VAR-01",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "nombreComunitario": "[EJEMPLO] Lo que se vende para afuera",
+      "comoReconocer": "[EJEMPLO] Productos que salen hacia el municipio vecino",
+      "lectura": "tension",
+      "fichas": [
+        "SD-S01-F04"
+      ],
+      "sesionOrigen": "SD-S01",
+      "dimension": "sistemica",
+      "categoria": 3,
+      "linaje": [],
+      "id": "VAR-02",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "nombreComunitario": "[EJEMPLO] Hasta donde llega lo nuestro",
+      "comoReconocer": "[EJEMPLO] El lugar donde la gente dice «de aquí para allá ya es otra gente»",
+      "lectura": "tension",
+      "fichas": [
+        "BE-S01-F01"
+      ],
+      "sesionOrigen": "BE-S01",
+      "dimension": "vivida",
+      "categoria": 4,
+      "linaje": [],
+      "id": "VAR-03",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "nombreComunitario": "[EJEMPLO] Los nombres de aquí",
+      "comoReconocer": "[EJEMPLO] Lugares que tienen nombre en la boca de la gente y no en el papel",
+      "lectura": "omision",
+      "fichas": [
+        "BE-S01-F02"
+      ],
+      "sesionOrigen": "BE-S01",
+      "dimension": "vivida",
+      "categoria": 7,
+      "linaje": [],
+      "id": "VAR-04",
+      "fecha_registro": "2026-09-01"
+    },
+    {
+      "ejemplo": true,
+      "nombreComunitario": "[EJEMPLO] Hasta donde llega la alcaldía",
+      "comoReconocer": "[EJEMPLO] Zonas donde la gente dice que la institución no viene o viene poco",
+      "lectura": "tension",
+      "fichas": [
+        "NO-S01-F01",
+        "NO-S01-F02"
+      ],
+      "sesionOrigen": "NO-S01",
+      "dimension": "mediacion",
+      "categoria": 8,
+      "linaje": [],
+      "id": "VAR-05",
+      "fecha_registro": "2026-09-01"
+    }
+  ]
+}

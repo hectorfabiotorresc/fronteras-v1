@@ -1,0 +1,532 @@
+{
+  "EJEMPLO": "EJEMPLO. Datos ficticios para mostrar el modelo de datos. No representan el territorio, ni sus límites, ni sus veredas, ni cifras reales (CLAUDE.md, regla 6).",
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            230,
+            250
+          ],
+          [
+            200,
+            220
+          ],
+          [
+            190,
+            180
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "SD-S01-S01-G1-M01",
+        "sesion": "SD-S01",
+        "grupo": "G1",
+        "categoria": 1,
+        "relato": "[EJEMPLO] Para ir al puesto de salud usamos el camino de abajo; por la vía oficial se demora el doble.",
+        "voz": "vivida",
+        "ejemplo": true,
+        "nota": "Coordenadas en el plano del mapa base de EJEMPLO (sin georreferencia)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            250,
+            260
+          ],
+          [
+            340,
+            240
+          ],
+          [
+            470,
+            220
+          ],
+          [
+            560,
+            200
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "SD-S01-S01-G2-M01",
+        "sesion": "SD-S01",
+        "grupo": "G2",
+        "categoria": 1,
+        "relato": "[EJEMPLO] La trocha que cruza hacia el otro municipio no está en ningún mapa.",
+        "voz": "vivida",
+        "ejemplo": true,
+        "nota": "Coordenadas en el plano del mapa base de EJEMPLO (sin georreferencia)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120,
+              420
+            ],
+            [
+              170,
+              410
+            ],
+            [
+              180,
+              450
+            ],
+            [
+              130,
+              460
+            ],
+            [
+              120,
+              420
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "SD-S01-S02-G1-M01",
+        "sesion": "SD-S01",
+        "grupo": "G1",
+        "categoria": 2,
+        "relato": "[EJEMPLO] El nacimiento de agua que cuidamos entre las dos veredas.",
+        "voz": "vivida",
+        "ejemplo": true,
+        "nota": "Coordenadas en el plano del mapa base de EJEMPLO (sin georreferencia)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            150,
+            300
+          ],
+          [
+            300,
+            280
+          ],
+          [
+            600,
+            260
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "SD-S01-S03-G2-M01",
+        "sesion": "SD-S01",
+        "grupo": "G2",
+        "categoria": 3,
+        "relato": "[EJEMPLO] El cacao sale todo hacia el otro municipio, allá está quien compra.",
+        "voz": "vivida",
+        "ejemplo": true,
+        "nota": "Coordenadas en el plano del mapa base de EJEMPLO (sin georreferencia)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              200,
+              120
+            ],
+            [
+              520,
+              100
+            ],
+            [
+              600,
+              260
+            ],
+            [
+              540,
+              420
+            ],
+            [
+              260,
+              440
+            ],
+            [
+              170,
+              300
+            ],
+            [
+              200,
+              120
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "BE-S01-S04-G1-M01",
+        "sesion": "BE-S01",
+        "grupo": "G1",
+        "categoria": 4,
+        "relato": "[EJEMPLO] Nuestro territorio llega hasta el río y la loma; de ahí para allá ya es otra gente.",
+        "voz": "vivida",
+        "ejemplo": true,
+        "nota": "Coordenadas en el plano del mapa base de EJEMPLO (sin georreferencia)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              240,
+              160
+            ],
+            [
+              430,
+              150
+            ],
+            [
+              460,
+              300
+            ],
+            [
+              400,
+              380
+            ],
+            [
+              250,
+              360
+            ],
+            [
+              240,
+              160
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "BE-S01-S04-G2-M01",
+        "sesion": "BE-S01",
+        "grupo": "G2",
+        "categoria": 4,
+        "relato": "[EJEMPLO] Para nosotros el territorio es más pequeño: termina en la quebrada.",
+        "voz": "vivida",
+        "ejemplo": true,
+        "nota": "Coordenadas en el plano del mapa base de EJEMPLO (sin georreferencia)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          620,
+          140
+        ]
+      },
+      "properties": {
+        "codigo": "BE-S01-S07-G2-M01",
+        "sesion": "BE-S01",
+        "grupo": "G2",
+        "categoria": 7,
+        "relato": "[EJEMPLO] A este cerro le decimos «El Mirador», en el mapa oficial no tiene nombre.",
+        "voz": "vivida",
+        "ejemplo": true,
+        "nota": "Coordenadas en el plano del mapa base de EJEMPLO (sin georreferencia)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              620,
+              360
+            ],
+            [
+              740,
+              350
+            ],
+            [
+              760,
+              450
+            ],
+            [
+              640,
+              470
+            ],
+            [
+              620,
+              360
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "NO-S01-S08-G1-M01",
+        "sesion": "NO-S01",
+        "grupo": "G1",
+        "categoria": 8,
+        "relato": "[EJEMPLO] Por esta zona no pasa nadie de la alcaldía; acá el municipio no llega.",
+        "voz": "vivida",
+        "ejemplo": true,
+        "nota": "Coordenadas en el plano del mapa base de EJEMPLO (sin georreferencia)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              630,
+              370
+            ],
+            [
+              730,
+              365
+            ],
+            [
+              745,
+              440
+            ],
+            [
+              650,
+              455
+            ],
+            [
+              630,
+              370
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "NO-S01-S08-G2-M01",
+        "sesion": "NO-S01",
+        "grupo": "G2",
+        "categoria": 8,
+        "relato": "[EJEMPLO] Sí vienen de la alcaldía, pero solo de vez en cuando.",
+        "voz": "vivida",
+        "ejemplo": true,
+        "nota": "Coordenadas en el plano del mapa base de EJEMPLO (sin georreferencia)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            420,
+            0
+          ],
+          [
+            440,
+            90
+          ],
+          [
+            410,
+            180
+          ],
+          [
+            455,
+            270
+          ],
+          [
+            430,
+            360
+          ],
+          [
+            470,
+            460
+          ],
+          [
+            450,
+            560
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "N2-001",
+        "voz": "normativa",
+        "documento": "EJEMPLO — documento ficticio",
+        "autoridad": "EJEMPLO — autoridad ficticia",
+        "fecha": "2000-01-01",
+        "articulo": "Art. 0 (EJEMPLO)",
+        "ejemplo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0,
+            300
+          ],
+          [
+            120,
+            290
+          ],
+          [
+            230,
+            320
+          ],
+          [
+            330,
+            300
+          ],
+          [
+            432,
+            330
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "N2-002",
+        "voz": "normativa",
+        "documento": "EJEMPLO — documento ficticio",
+        "autoridad": "EJEMPLO — autoridad ficticia",
+        "fecha": "2000-01-01",
+        "articulo": "Art. 1 (EJEMPLO)",
+        "ejemplo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60,
+              400
+            ],
+            [
+              210,
+              380
+            ],
+            [
+              260,
+              470
+            ],
+            [
+              150,
+              540
+            ],
+            [
+              40,
+              520
+            ],
+            [
+              60,
+              400
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "N3-001",
+        "voz": "normativa",
+        "documento": "EJEMPLO — documento ficticio",
+        "autoridad": "EJEMPLO — autoridad ficticia",
+        "fecha": "2005-01-01",
+        "articulo": "Resolución 0 (EJEMPLO)",
+        "ejemplo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          180,
+          160
+        ]
+      },
+      "properties": {
+        "codigo": "N4-001",
+        "voz": "normativa",
+        "documento": "EJEMPLO — documento ficticio",
+        "autoridad": "EJEMPLO — autoridad ficticia",
+        "fecha": "2010-01-01",
+        "articulo": "Folio 0 (EJEMPLO)",
+        "ejemplo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90,
+          60
+        ]
+      },
+      "properties": {
+        "codigo": "N4-002",
+        "voz": "normativa",
+        "documento": "EJEMPLO — documento ficticio",
+        "autoridad": "EJEMPLO — autoridad ficticia",
+        "fecha": "2010-01-01",
+        "articulo": "Folio 1 (EJEMPLO)",
+        "ejemplo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            300,
+            0
+          ],
+          [
+            330,
+            140
+          ],
+          [
+            300,
+            260
+          ],
+          [
+            360,
+            380
+          ],
+          [
+            340,
+            560
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "N1-001",
+        "voz": "normativa",
+        "documento": "EJEMPLO — documento ficticio",
+        "autoridad": "EJEMPLO — autoridad ficticia",
+        "fecha": "1999-01-01",
+        "articulo": "Art. 0 (EJEMPLO)",
+        "ejemplo": true
+      }
+    }
+  ]
+}

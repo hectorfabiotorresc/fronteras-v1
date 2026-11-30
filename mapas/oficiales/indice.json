@@ -1,0 +1,388 @@
+{
+ "nota": "Límites descargados de servicios oficiales. Cada conjunto dice quién lo hizo, cuándo se consultó y qué valor tiene. Ninguno se da por verificado: lo decide el investigador contra el expediente.",
+ "conjuntos": [
+  {
+   "id": "igac-municipios",
+   "titulo": "Límites municipales (IGAC)",
+   "archivo": "igac-municipios.geojson",
+   "submapa": "N2",
+   "escala": "Municipal",
+   "autoridad": "Instituto Geográfico Agustín Codazzi (IGAC)",
+   "documento": "Capa «Municipio, Distrito y Área no municipalizada» de la cartografía oficial del IGAC",
+   "servicio": "https://mapas2.igac.gov.co/server/rest/services/carto/municipios/MapServer/0",
+   "consulta": "MpCodigo IN ('17662','17495')",
+   "descargado": "2026-11-30",
+   "sistema": "EPSG:4326 (WGS 84)",
+   "sistemaNota": "El servicio guarda los datos en EPSG:9377 (MAGNA-SIRGAS, origen nacional) y los entregó ya convertidos a grados. La plataforma no reproyectó nada.",
+   "estado": "Fuente oficial. El propio IGAC advierte una restricción de uso, que se copia en cada elemento. Falta contrastarlo con el expediente: queda POR VERIFICAR.",
+   "licencia": "El servicio no declara licencia. La Resolución IGAC 471 de 2020 pone la cartografía oficializada bajo CC BY 4.0.",
+   "elementos": [
+    {
+     "ref": "igac-municipios:17662",
+     "nombre": "Límite municipal de Samaná",
+     "articulo": "El servicio no registra la norma de creación de este municipio",
+     "dice": "Límite municipal de Samaná (código DANE 17662) según el servicio del IGAC, consultado el 2026-11-30. Área que registra: 75.768,43 ha. Restricción que declara el IGAC: “No es apropiada su aplicación para la ubicación exacta de puntos ni para el cálculo de áreas y distancias"
+    },
+    {
+     "ref": "igac-municipios:17495",
+     "nombre": "Límite municipal de Norcasia",
+     "articulo": "Ordenanza No. 327 de 1999",
+     "dice": "Límite municipal de Norcasia (código DANE 17495) según el servicio del IGAC, consultado el 2026-11-30. Área que registra: 22.737,86 ha. Restricción que declara el IGAC: “No es apropiada su aplicación para la ubicación exacta de puntos ni para el cálculo de áreas y distancias"
+    }
+   ]
+  },
+  {
+   "id": "dane-veredas-2025",
+   "titulo": "Veredas: nivel de referencia del DANE (2025)",
+   "archivo": "dane-veredas-2025.geojson",
+   "submapa": "N2",
+   "escala": "Veredal",
+   "autoridad": "Departamento Administrativo Nacional de Estadística (DANE)",
+   "documento": "Nivel de referencia de veredas 2025 del Marco Geoestadístico Nacional",
+   "servicio": "https://geoportal.dane.gov.co/mparcgis/rest/services/NIVEL_DE_REFERENCIA_DE_VEREDAS/Serv_CapasNivelReferenciaVeredas_2025/MapServer/1",
+   "consulta": "mpio_cdpmp IN ('17662','17495')",
+   "descargado": "2026-11-30",
+   "sistema": "EPSG:4326 (WGS 84)",
+   "sistemaNota": "El servicio guarda los datos en EPSG:3857 y los entregó ya convertidos a grados. La plataforma no reproyectó nada.",
+   "estado": "NO ES UN LÍMITE OFICIAL. El DANE la declara de referencia estadística y dice que delimitar veredas y corregimientos compete al municipio. No trae los corregimientos San Diego ni Berlín.",
+   "licencia": "Datos abiertos del DANE: uso y transformación citando la fuente (términos y condiciones del DANE).",
+   "elementos": [
+    {
+     "ref": "dane-veredas-2025:17662-018",
+     "nombre": "Vereda El Bosque (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 018. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda El Bosque, municipio de Samaná. Área que registra: 2.006,33 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-016",
+     "nombre": "Vereda California (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 016. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda California, municipio de Samaná. Área que registra: 2.166,52 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-017",
+     "nombre": "Vereda Animas (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 017. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Animas, municipio de Samaná. Área que registra: 2.450,44 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-015",
+     "nombre": "Vereda Segovia (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 015. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Segovia, municipio de Samaná. Área que registra: 2.076,96 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-002",
+     "nombre": "Vereda Brasil (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 002. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Brasil, municipio de Samaná. Área que registra: 1.782,79 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-020",
+     "nombre": "Vereda Encimadas (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 020. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Encimadas, municipio de Samaná. Área que registra: 2.150,86 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-019",
+     "nombre": "Vereda La Sombra (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 019. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda La Sombra, municipio de Samaná. Área que registra: 2.376,23 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-014",
+     "nombre": "Vereda Media Cuesta (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 014. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Media Cuesta, municipio de Samaná. Área que registra: 2.017,3 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-013",
+     "nombre": "Vereda Pekin (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 013. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Pekin, municipio de Samaná. Área que registra: 1.544,22 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-021",
+     "nombre": "Vereda Santa Isabel (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 021. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Santa Isabel, municipio de Samaná. Área que registra: 2.253,46 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-012",
+     "nombre": "Vereda Campamento (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 012. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Campamento, municipio de Samaná. Área que registra: 2.041,24 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-023",
+     "nombre": "Vereda Naranjal (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 023. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Naranjal, municipio de Samaná. Área que registra: 2.076,16 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-024",
+     "nombre": "Vereda San Antonio (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 024. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda San Antonio, municipio de Samaná. Área que registra: 2.075,96 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-022",
+     "nombre": "Vereda El Cirpial (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 022. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda El Cirpial, municipio de Samaná. Área que registra: 1.982,05 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-025",
+     "nombre": "Vereda La Vella (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 025. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda La Vella, municipio de Samaná. Área que registra: 1.945,48 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-027",
+     "nombre": "Vereda La Bretaña (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 027. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda La Bretaña, municipio de Samaná. Área que registra: 1.499,08 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-030",
+     "nombre": "Vereda Montecristo (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 030. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Montecristo, municipio de Samaná. Área que registra: 1.965,17 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-028",
+     "nombre": "Vereda Santamaria (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 028. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Santamaria, municipio de Samaná. Área que registra: 1.952,8 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-011",
+     "nombre": "Vereda Sasaima (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 011. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Sasaima, municipio de Samaná. Área que registra: 2.371,62 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-026",
+     "nombre": "Vereda Bombona (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 026. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Bombona, municipio de Samaná. Área que registra: 2.550,14 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-029",
+     "nombre": "Vereda Guayaquil (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 029. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Guayaquil, municipio de Samaná. Área que registra: 2.058,6 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-001",
+     "nombre": "Vereda Cristales (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 001. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Cristales, municipio de Samaná. Área que registra: 1.985,96 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-031",
+     "nombre": "Vereda Santa Marta (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 031. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Santa Marta, municipio de Samaná. Área que registra: 2.005,59 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-010",
+     "nombre": "Vereda Tulia (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 010. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Tulia, municipio de Samaná. Área que registra: 1.897,39 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-034",
+     "nombre": "Vereda Santa Rosa (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 034. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Santa Rosa, municipio de Samaná. Área que registra: 1.956,24 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-033",
+     "nombre": "Vereda Italia (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 033. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Italia, municipio de Samaná. Área que registra: 2.467,79 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-032",
+     "nombre": "Vereda Rio Manso (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 032. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Rio Manso, municipio de Samaná. Área que registra: 2.053,63 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-009",
+     "nombre": "Vereda Riachuelo (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 009. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Riachuelo, municipio de Samaná. Área que registra: 1.912,11 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-008",
+     "nombre": "Vereda Castillo (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 008. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Castillo, municipio de Samaná. Área que registra: 2.103,79 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-035",
+     "nombre": "Vereda Raudales (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 035. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Raudales, municipio de Samaná. Área que registra: 2.227,7 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-005",
+     "nombre": "Vereda La Esmeralda (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 005. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda La Esmeralda, municipio de Samaná. Área que registra: 1.608,31 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-036",
+     "nombre": "Vereda Quebrada Seca (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 036. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Quebrada Seca, municipio de Samaná. Área que registra: 2.041,7 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-007",
+     "nombre": "Vereda Doradal (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 007. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Doradal, municipio de Samaná. Área que registra: 1.974,56 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-004",
+     "nombre": "Vereda El Tesoro (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 004. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda El Tesoro, municipio de Samaná. Área que registra: 3.914,34 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-003",
+     "nombre": "Vereda La Mensajeria (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 003. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda La Mensajeria, municipio de Samaná. Área que registra: 2.301,84 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17662-006",
+     "nombre": "Vereda Linda (Samaná), referencia del DANE",
+     "articulo": "Código de vereda 006. Fuente que declara el DANE: ESRI, cartografia entidad, sin año",
+     "dice": "Polígono de referencia estadística de la vereda Linda, municipio de Samaná. Área que registra: 1.858,84 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-014",
+     "nombre": "Vereda Planes Mirador (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 014. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda Planes Mirador, municipio de Norcasia. Área que registra: 1.001,27 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-004",
+     "nombre": "Vereda La Ermita (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 004. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda La Ermita, municipio de Norcasia. Área que registra: 858,68 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-013",
+     "nombre": "Vereda Moscovita (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 013. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda Moscovita, municipio de Norcasia. Área que registra: 517,73 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-012",
+     "nombre": "Vereda Montebello (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 012. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda Montebello, municipio de Norcasia. Área que registra: 698,04 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-002",
+     "nombre": "Vereda El Eden (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 002. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda El Eden, municipio de Norcasia. Área que registra: 742,78 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-010",
+     "nombre": "Vereda Los Ceibos (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 010. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda Los Ceibos, municipio de Norcasia. Área que registra: 410,54 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-005",
+     "nombre": "Vereda La Estrella (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 005. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda La Estrella, municipio de Norcasia. Área que registra: 1.653,73 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-008",
+     "nombre": "Vereda La Samaria (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 008. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda La Samaria, municipio de Norcasia. Área que registra: 838,99 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-016",
+     "nombre": "Vereda San José (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 016. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda San José, municipio de Norcasia. Área que registra: 1.391,83 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-009",
+     "nombre": "Vereda Las Delicias (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 009. Fuente que declara el DANE: ALCALDIA, pot, año 2017",
+     "dice": "Polígono de referencia estadística de la vereda Las Delicias, municipio de Norcasia. Área que registra: 1.826,16 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-003",
+     "nombre": "Vereda El Jagual (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 003. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda El Jagual, municipio de Norcasia. Área que registra: 3.896,07 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-011",
+     "nombre": "Vereda Manizalito (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 011. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda Manizalito, municipio de Norcasia. Área que registra: 1.079,95 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-017",
+     "nombre": "Vereda Santa Maria (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 017. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda Santa Maria, municipio de Norcasia. Área que registra: 513,71 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-007",
+     "nombre": "Vereda La Quiebra De Roque (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 007. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda La Quiebra De Roque, municipio de Norcasia. Área que registra: 4.485,19 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-015",
+     "nombre": "Vereda San Esteban (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 015. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda San Esteban, municipio de Norcasia. Área que registra: 923,67 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-001",
+     "nombre": "Vereda Cadenales (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 001. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda Cadenales, municipio de Norcasia. Área que registra: 1.138,34 ha. No es un límite oficial."
+    },
+    {
+     "ref": "dane-veredas-2025:17495-006",
+     "nombre": "Vereda La Quiebra (Norcasia), referencia del DANE",
+     "articulo": "Código de vereda 006. Fuente que declara el DANE: ALCALDIA, pot, año 2010",
+     "dice": "Polígono de referencia estadística de la vereda La Quiebra, municipio de Norcasia. Área que registra: 671,34 ha. No es un límite oficial."
+    }
+   ]
+  }
+ ],
+ "noDescargado": [
+  {
+   "que": "Límite de Samaná antes de 1999 (DANE, MGN 1993)",
+   "porque": "El servicio entrega los atributos (Samaná: 985,08 km²; Caldas: 25 municipios, sin Norcasia; norma: Decreto 1181 del 20 de octubre de 1908) pero falla al pedir la geometría (error 500 el 2026-11-30).",
+   "donde": "https://geoportal.dane.gov.co/servicios/descarga-y-metadatos/datos-geoestadisticos/?cod=126"
+  },
+  {
+   "que": "Corregimientos San Diego y Berlín",
+   "porque": "Ninguna fuente pública consultada trae sus polígonos: solo puntos.",
+   "donde": "Alcaldía de Samaná: esquema de ordenamiento territorial y acuerdos del Concejo"
+  },
+  {
+   "que": "Parque Nacional Natural Selva de Florencia",
+   "porque": "El registro RUNAP lo entrega en shapefile, que este equipo no puede convertir.",
+   "donde": "https://runap.parquesnacionales.gov.co/area-protegida/135"
+  }
+ ]
+}

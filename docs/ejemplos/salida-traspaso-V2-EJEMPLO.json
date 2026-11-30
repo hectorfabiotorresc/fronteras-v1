@@ -1,0 +1,1765 @@
+{
+  "EJEMPLO": "EJEMPLO. Datos ficticios para mostrar el modelo de datos. No representan el territorio, ni sus límites, ni sus veredas, ni cifras reales (CLAUDE.md, regla 6).",
+  "tipo": "Traspaso de V1 a V2 (PL §13)",
+  "generado": "(fecha de la exportación)",
+  "capasVividas": {
+    "uso": "Se incorporan al prototipo",
+    "porLocalidadYCategoria": {
+      "SD": {
+        "1": [
+          "SD-S01-S01-G1-M01",
+          "SD-S01-S01-G2-M01"
+        ],
+        "2": [
+          "SD-S01-S02-G1-M01"
+        ],
+        "3": [
+          "SD-S01-S03-G2-M01"
+        ]
+      },
+      "BE": {
+        "4": [
+          "BE-S01-S04-G1-M01",
+          "BE-S01-S04-G2-M01"
+        ],
+        "7": [
+          "BE-S01-S07-G2-M01"
+        ]
+      },
+      "NO": {
+        "8": [
+          "NO-S01-S08-G1-M01",
+          "NO-S01-S08-G2-M01"
+        ],
+        "9": [
+          "NO-S01-S09-G2-M01"
+        ]
+      }
+    },
+    "marcas": [
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "submapa": "S01",
+        "categoria": 1,
+        "pregunta": 2,
+        "grupo": "G1",
+        "tipoMarca": "linea",
+        "relato": "[EJEMPLO] Para ir al puesto de salud usamos el camino de abajo; por la vía oficial se demora el doble.",
+        "zona": {
+          "tipo": "celda",
+          "valor": "B3"
+        },
+        "geometria": {
+          "tipo": "linea",
+          "puntos": [
+            [
+              230,
+              250
+            ],
+            [
+              200,
+              220
+            ],
+            [
+              190,
+              180
+            ]
+          ]
+        },
+        "visibilidad": "publico",
+        "aportantes": [
+          "P-SD-001",
+          "P-SD-002"
+        ],
+        "dimension": "vivida",
+        "id": "SD-S01-S01-G1-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T10:41:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "submapa": "S01",
+        "categoria": 1,
+        "pregunta": 3,
+        "grupo": "G2",
+        "tipoMarca": "linea",
+        "relato": "[EJEMPLO] La trocha que cruza hacia el otro municipio no está en ningún mapa.",
+        "zona": {
+          "tipo": "relacion",
+          "valor": "Poblado de ejemplo 1 → Poblado de ejemplo 2"
+        },
+        "geometria": {
+          "tipo": "linea",
+          "puntos": [
+            [
+              250,
+              260
+            ],
+            [
+              340,
+              240
+            ],
+            [
+              470,
+              220
+            ],
+            [
+              560,
+              200
+            ]
+          ]
+        },
+        "visibilidad": "comunidad",
+        "aportantes": [
+          "P-SD-003",
+          "P-SD-004"
+        ],
+        "dimension": "sistemica",
+        "id": "SD-S01-S01-G2-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T10:48:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "submapa": "S02",
+        "categoria": 2,
+        "pregunta": 3,
+        "grupo": "G1",
+        "tipoMarca": "area",
+        "relato": "[EJEMPLO] El nacimiento de agua que cuidamos entre las dos veredas.",
+        "zona": {
+          "tipo": "lugar",
+          "valor": "El Nacimiento (EJEMPLO)"
+        },
+        "geometria": {
+          "tipo": "area",
+          "puntos": [
+            [
+              120,
+              420
+            ],
+            [
+              170,
+              410
+            ],
+            [
+              180,
+              450
+            ],
+            [
+              130,
+              460
+            ]
+          ]
+        },
+        "visibilidad": "publico",
+        "aportantes": [
+          "P-SD-001"
+        ],
+        "dimension": "vivida",
+        "id": "SD-S01-S02-G1-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T10:55:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "submapa": "S03",
+        "categoria": 3,
+        "pregunta": 4,
+        "grupo": "G2",
+        "tipoMarca": "linea",
+        "relato": "[EJEMPLO] El cacao sale todo hacia el otro municipio, allá está quien compra.",
+        "zona": {
+          "tipo": "relacion",
+          "valor": "Zona de cultivo (EJEMPLO) → Mercado vecino (EJEMPLO)"
+        },
+        "geometria": {
+          "tipo": "linea",
+          "puntos": [
+            [
+              150,
+              300
+            ],
+            [
+              300,
+              280
+            ],
+            [
+              600,
+              260
+            ]
+          ]
+        },
+        "visibilidad": "publico",
+        "aportantes": [
+          "P-SD-003",
+          "P-SD-004"
+        ],
+        "dimension": "sistemica",
+        "id": "SD-S01-S03-G2-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T11:02:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "BE-S01",
+        "submapa": "S04",
+        "categoria": 4,
+        "pregunta": 2,
+        "grupo": "G1",
+        "tipoMarca": "frontera",
+        "relato": "[EJEMPLO] Nuestro territorio llega hasta el río y la loma; de ahí para allá ya es otra gente.",
+        "zona": {
+          "tipo": "lugar",
+          "valor": "Frontera propia G1 (EJEMPLO)"
+        },
+        "geometria": {
+          "tipo": "area",
+          "puntos": [
+            [
+              200,
+              120
+            ],
+            [
+              520,
+              100
+            ],
+            [
+              600,
+              260
+            ],
+            [
+              540,
+              420
+            ],
+            [
+              260,
+              440
+            ],
+            [
+              170,
+              300
+            ]
+          ]
+        },
+        "visibilidad": "publico",
+        "aportantes": [
+          "P-BE-001"
+        ],
+        "dimension": "vivida",
+        "id": "BE-S01-S04-G1-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T14:46:00.000Z",
+          "sesion": "BE-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "BE-S01",
+        "submapa": "S04",
+        "categoria": 4,
+        "pregunta": 2,
+        "grupo": "G2",
+        "tipoMarca": "frontera",
+        "relato": "[EJEMPLO] Para nosotros el territorio es más pequeño: termina en la quebrada.",
+        "zona": {
+          "tipo": "lugar",
+          "valor": "Frontera propia G2 (EJEMPLO)"
+        },
+        "geometria": {
+          "tipo": "area",
+          "puntos": [
+            [
+              240,
+              160
+            ],
+            [
+              430,
+              150
+            ],
+            [
+              460,
+              300
+            ],
+            [
+              400,
+              380
+            ],
+            [
+              250,
+              360
+            ]
+          ]
+        },
+        "visibilidad": "publico",
+        "aportantes": [
+          "P-BE-002",
+          "P-BE-003"
+        ],
+        "dimension": "vivida",
+        "id": "BE-S01-S04-G2-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T14:53:00.000Z",
+          "sesion": "BE-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "BE-S01",
+        "submapa": "S07",
+        "categoria": 7,
+        "pregunta": 1,
+        "grupo": "G2",
+        "tipoMarca": "punto",
+        "relato": "[EJEMPLO] A este cerro le decimos «El Mirador», en el mapa oficial no tiene nombre.",
+        "zona": {
+          "tipo": "lugar",
+          "valor": "El Mirador (EJEMPLO)"
+        },
+        "geometria": {
+          "tipo": "punto",
+          "puntos": [
+            [
+              620,
+              140
+            ]
+          ]
+        },
+        "visibilidad": "publico",
+        "aportantes": [
+          "P-BE-002",
+          "P-BE-003"
+        ],
+        "dimension": "vivida",
+        "id": "BE-S01-S07-G2-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T15:00:00.000Z",
+          "sesion": "BE-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "NO-S01",
+        "submapa": "S08",
+        "categoria": 8,
+        "pregunta": 5,
+        "grupo": "G1",
+        "tipoMarca": "area",
+        "relato": "[EJEMPLO] Por esta zona no pasa nadie de la alcaldía; acá el municipio no llega.",
+        "zona": {
+          "tipo": "celda",
+          "valor": "G5"
+        },
+        "geometria": {
+          "tipo": "area",
+          "puntos": [
+            [
+              620,
+              360
+            ],
+            [
+              740,
+              350
+            ],
+            [
+              760,
+              450
+            ],
+            [
+              640,
+              470
+            ]
+          ]
+        },
+        "visibilidad": "publico",
+        "aportantes": [
+          "P-NO-001"
+        ],
+        "dimension": "mediacion",
+        "id": "NO-S01-S08-G1-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T17:20:00.000Z",
+          "sesion": "NO-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "NO-S01",
+        "submapa": "S09",
+        "categoria": 9,
+        "pregunta": 2,
+        "grupo": "G2",
+        "tipoMarca": "relato",
+        "relato": "[EJEMPLO] Las decisiones las mueve la junta, pero solo se oye en la parte de arriba.",
+        "zona": {
+          "tipo": "lugar",
+          "valor": "Junta (EJEMPLO)"
+        },
+        "geometria": null,
+        "visibilidad": "grupo",
+        "aportantes": [
+          "P-NO-002",
+          "P-NO-003"
+        ],
+        "dimension": "mediacion",
+        "id": "NO-S01-S09-G2-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T17:27:00.000Z",
+          "sesion": "NO-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "NO-S01",
+        "submapa": "S08",
+        "categoria": 8,
+        "pregunta": 5,
+        "grupo": "G2",
+        "tipoMarca": "area",
+        "relato": "[EJEMPLO] Sí vienen de la alcaldía, pero solo de vez en cuando.",
+        "zona": {
+          "tipo": "celda",
+          "valor": "G5"
+        },
+        "geometria": {
+          "tipo": "area",
+          "puntos": [
+            [
+              630,
+              370
+            ],
+            [
+              730,
+              365
+            ],
+            [
+              745,
+              440
+            ],
+            [
+              650,
+              455
+            ]
+          ]
+        },
+        "visibilidad": "publico",
+        "aportantes": [
+          "P-NO-003"
+        ],
+        "dimension": "mediacion",
+        "id": "NO-S01-S08-G2-M01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T17:34:00.000Z",
+          "sesion": "NO-S01"
+        }
+      }
+    ]
+  },
+  "fichasYMatriz": {
+    "uso": "Base del diagnóstico y del contraste",
+    "fichas": [
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "fecha": "2026-09-12",
+        "lugar": "Salón comunal (EJEMPLO)",
+        "actores": "G1, G2",
+        "normativo": "N4-001",
+        "marcas": [
+          "SD-S01-S01-G1-M01"
+        ],
+        "vivido": "Ruta real al puesto de salud",
+        "lectura": "tension",
+        "descripcion": "[EJEMPLO] La norma asigna el puesto como prestador de todo el corregimiento; el grupo describe que llegar toma el doble por la vía oficial.",
+        "intensidad": "alta",
+        "alcance": "extendido",
+        "decisionDiseno": "Registrar tiempo real junto al prestador asignado",
+        "version": "V2",
+        "zona": {
+          "tipo": "celda",
+          "valor": "B3"
+        },
+        "categorias": [
+          1
+        ],
+        "dimensiones": [
+          "vivida",
+          "sistemica"
+        ],
+        "lecturaDe": "comunitaria",
+        "id": "SD-S01-F01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T11:58:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "fecha": "2026-09-12",
+        "lugar": "Salón comunal (EJEMPLO)",
+        "actores": "G2",
+        "normativo": null,
+        "marcas": [
+          "SD-S01-S01-G2-M01"
+        ],
+        "vivido": "Trocha entre poblados",
+        "lectura": "omision",
+        "descripcion": "[EJEMPLO] El camino que conecta con el municipio vecino no aparece en la cartografía.",
+        "intensidad": "media",
+        "alcance": "localizado",
+        "decisionDiseno": "Capa de caminos no oficiales",
+        "version": "V2",
+        "zona": {
+          "tipo": "relacion",
+          "valor": "Poblado de ejemplo 1 → Poblado de ejemplo 2"
+        },
+        "categorias": [
+          1
+        ],
+        "dimensiones": [
+          "sistemica"
+        ],
+        "lecturaDe": "comunitaria",
+        "id": "SD-S01-F02",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T12:05:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "fecha": "2026-09-12",
+        "lugar": "Salón comunal (EJEMPLO)",
+        "actores": "G1",
+        "normativo": "N3-001",
+        "marcas": [
+          "SD-S01-S02-G1-M01"
+        ],
+        "vivido": "Nacimiento cuidado por dos veredas",
+        "lectura": "apropiacion",
+        "descripcion": "[EJEMPLO] Dentro del área protegida, las veredas mantienen un acuerdo propio de cuidado.",
+        "intensidad": "baja",
+        "alcance": "localizado",
+        "decisionDiseno": "Campo de acuerdos comunitarios en la ficha",
+        "version": "V2",
+        "zona": {
+          "tipo": "lugar",
+          "valor": "El Nacimiento (EJEMPLO)"
+        },
+        "categorias": [
+          2
+        ],
+        "dimensiones": [
+          "vivida"
+        ],
+        "lecturaDe": "comunitaria",
+        "id": "SD-S01-F03",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T12:12:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "fecha": "2026-09-12",
+        "lugar": "Salón comunal (EJEMPLO)",
+        "actores": "G2",
+        "normativo": "N2-001",
+        "marcas": [
+          "SD-S01-S03-G2-M01"
+        ],
+        "vivido": "Circuito del cacao",
+        "lectura": "tension",
+        "descripcion": "[EJEMPLO] El límite municipal corta el circuito de venta del cacao.",
+        "intensidad": "media",
+        "alcance": "extendido",
+        "decisionDiseno": "",
+        "version": "V2",
+        "zona": {
+          "tipo": "celda",
+          "valor": "E4"
+        },
+        "categorias": [
+          3
+        ],
+        "dimensiones": [
+          "sistemica"
+        ],
+        "lecturaDe": "comunitaria",
+        "id": "SD-S01-F04",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T12:19:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "BE-S01",
+        "fecha": "2026-10-03",
+        "lugar": "Institución educativa (EJEMPLO)",
+        "actores": "G1, G2",
+        "normativo": "N2-001",
+        "marcas": [
+          "BE-S01-S04-G1-M01",
+          "BE-S01-S04-G2-M01"
+        ],
+        "vivido": "Dos fronteras propias distintas",
+        "lectura": "tension",
+        "descripcion": "[EJEMPLO] Las dos fronteras propias cruzan el límite municipal, cada una de forma distinta. Se conservan ambas.",
+        "intensidad": "alta",
+        "alcance": "extendido",
+        "decisionDiseno": "Mostrar fronteras de todos los grupos superpuestas",
+        "version": "V2",
+        "zona": {
+          "tipo": "celda",
+          "valor": "E3"
+        },
+        "categorias": [
+          4
+        ],
+        "dimensiones": [
+          "vivida"
+        ],
+        "lecturaDe": "comunitaria",
+        "id": "BE-S01-F01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T15:42:00.000Z",
+          "sesion": "BE-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "BE-S01",
+        "fecha": "2026-10-03",
+        "lugar": "Institución educativa (EJEMPLO)",
+        "actores": "G2",
+        "normativo": null,
+        "marcas": [
+          "BE-S01-S07-G2-M01"
+        ],
+        "vivido": "Nombre propio de un cerro",
+        "lectura": "omision",
+        "descripcion": "[EJEMPLO] El cerro tiene nombre comunitario y no aparece en el mapa oficial.",
+        "intensidad": "baja",
+        "alcance": "localizado",
+        "decisionDiseno": "",
+        "version": "V2",
+        "zona": {
+          "tipo": "lugar",
+          "valor": "El Mirador (EJEMPLO)"
+        },
+        "categorias": [
+          7
+        ],
+        "dimensiones": [
+          "vivida"
+        ],
+        "lecturaDe": "comunitaria",
+        "id": "BE-S01-F02",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T15:49:00.000Z",
+          "sesion": "BE-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "BE-S01",
+        "fecha": "2026-10-03",
+        "lugar": "Institución educativa (EJEMPLO)",
+        "actores": "G1",
+        "normativo": null,
+        "marcas": [],
+        "vivido": "[EJEMPLO] «Aquí la gente es de los dos lados a la vez»",
+        "lectura": "sin_lectura",
+        "descripcion": "[EJEMPLO] El grupo no logró ubicar este quiebre en ninguna de las cuatro lecturas.",
+        "intensidad": "media",
+        "alcance": "extendido",
+        "decisionDiseno": "Revisar la tipología de lecturas",
+        "version": "V2",
+        "zona": {
+          "tipo": "celda",
+          "valor": "E2"
+        },
+        "categorias": [
+          4
+        ],
+        "dimensiones": [
+          "vivida"
+        ],
+        "lecturaDe": "comunitaria",
+        "id": "BE-S01-F03",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T15:56:00.000Z",
+          "sesion": "BE-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "NO-S01",
+        "fecha": "2026-11-20",
+        "lugar": "Casa de la cultura (EJEMPLO)",
+        "actores": "G1",
+        "normativo": "N4-002",
+        "marcas": [
+          "NO-S01-S08-G1-M01"
+        ],
+        "vivido": "Zona de ausencia institucional",
+        "lectura": "tension",
+        "descripcion": "[EJEMPLO] La norma da por cubierta la zona; el grupo la vive como vacío.",
+        "intensidad": "alta",
+        "alcance": "localizado",
+        "decisionDiseno": "",
+        "version": "V2",
+        "zona": {
+          "tipo": "celda",
+          "valor": "G5"
+        },
+        "categorias": [
+          8
+        ],
+        "dimensiones": [
+          "mediacion"
+        ],
+        "lecturaDe": "comunitaria",
+        "id": "NO-S01-F01",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T18:16:00.000Z",
+          "sesion": "NO-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "NO-S01",
+        "fecha": "2026-11-20",
+        "lugar": "Casa de la cultura (EJEMPLO)",
+        "actores": "G2",
+        "normativo": "N4-002",
+        "marcas": [
+          "NO-S01-S08-G2-M01"
+        ],
+        "vivido": "Presencia institucional ocasional",
+        "lectura": "correspondencia",
+        "descripcion": "[EJEMPLO] Para G2 la alcaldía sí llega a la zona, aunque de vez en cuando: coincide con lo que dice la norma. G1 la lee como choque. Se conservan las dos fichas.",
+        "intensidad": "media",
+        "alcance": "localizado",
+        "decisionDiseno": "Dejar ver en la matriz dos lecturas de la misma zona",
+        "version": "V2",
+        "zona": {
+          "tipo": "celda",
+          "valor": "G5"
+        },
+        "categorias": [
+          8
+        ],
+        "dimensiones": [
+          "mediacion"
+        ],
+        "lecturaDe": "comunitaria",
+        "id": "NO-S01-F02",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T18:23:00.000Z",
+          "sesion": "NO-S01"
+        }
+      }
+    ],
+    "matriz": [
+      {
+        "zona": {
+          "tipo": "celda",
+          "valor": "B3"
+        },
+        "celdas": {
+          "tension": [
+            {
+              "ejemplo": true,
+              "sesion": "SD-S01",
+              "fecha": "2026-09-12",
+              "lugar": "Salón comunal (EJEMPLO)",
+              "actores": "G1, G2",
+              "normativo": "N4-001",
+              "marcas": [
+                "SD-S01-S01-G1-M01"
+              ],
+              "vivido": "Ruta real al puesto de salud",
+              "lectura": "tension",
+              "descripcion": "[EJEMPLO] La norma asigna el puesto como prestador de todo el corregimiento; el grupo describe que llegar toma el doble por la vía oficial.",
+              "intensidad": "alta",
+              "alcance": "extendido",
+              "decisionDiseno": "Registrar tiempo real junto al prestador asignado",
+              "version": "V2",
+              "zona": {
+                "tipo": "celda",
+                "valor": "B3"
+              },
+              "categorias": [
+                1
+              ],
+              "dimensiones": [
+                "vivida",
+                "sistemica"
+              ],
+              "lecturaDe": "comunitaria",
+              "id": "SD-S01-F01",
+              "creado": {
+                "por": {
+                  "codigo": "EQ-REL-1",
+                  "rol": "relator"
+                },
+                "ts": "2026-09-01T11:58:00.000Z",
+                "sesion": "SD-S01"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "zona": {
+          "tipo": "celda",
+          "valor": "E2"
+        },
+        "celdas": {
+          "sin_lectura": [
+            {
+              "ejemplo": true,
+              "sesion": "BE-S01",
+              "fecha": "2026-10-03",
+              "lugar": "Institución educativa (EJEMPLO)",
+              "actores": "G1",
+              "normativo": null,
+              "marcas": [],
+              "vivido": "[EJEMPLO] «Aquí la gente es de los dos lados a la vez»",
+              "lectura": "sin_lectura",
+              "descripcion": "[EJEMPLO] El grupo no logró ubicar este quiebre en ninguna de las cuatro lecturas.",
+              "intensidad": "media",
+              "alcance": "extendido",
+              "decisionDiseno": "Revisar la tipología de lecturas",
+              "version": "V2",
+              "zona": {
+                "tipo": "celda",
+                "valor": "E2"
+              },
+              "categorias": [
+                4
+              ],
+              "dimensiones": [
+                "vivida"
+              ],
+              "lecturaDe": "comunitaria",
+              "id": "BE-S01-F03",
+              "creado": {
+                "por": {
+                  "codigo": "EQ-REL-1",
+                  "rol": "relator"
+                },
+                "ts": "2026-09-01T15:56:00.000Z",
+                "sesion": "BE-S01"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "zona": {
+          "tipo": "celda",
+          "valor": "E3"
+        },
+        "celdas": {
+          "tension": [
+            {
+              "ejemplo": true,
+              "sesion": "BE-S01",
+              "fecha": "2026-10-03",
+              "lugar": "Institución educativa (EJEMPLO)",
+              "actores": "G1, G2",
+              "normativo": "N2-001",
+              "marcas": [
+                "BE-S01-S04-G1-M01",
+                "BE-S01-S04-G2-M01"
+              ],
+              "vivido": "Dos fronteras propias distintas",
+              "lectura": "tension",
+              "descripcion": "[EJEMPLO] Las dos fronteras propias cruzan el límite municipal, cada una de forma distinta. Se conservan ambas.",
+              "intensidad": "alta",
+              "alcance": "extendido",
+              "decisionDiseno": "Mostrar fronteras de todos los grupos superpuestas",
+              "version": "V2",
+              "zona": {
+                "tipo": "celda",
+                "valor": "E3"
+              },
+              "categorias": [
+                4
+              ],
+              "dimensiones": [
+                "vivida"
+              ],
+              "lecturaDe": "comunitaria",
+              "id": "BE-S01-F01",
+              "creado": {
+                "por": {
+                  "codigo": "EQ-REL-1",
+                  "rol": "relator"
+                },
+                "ts": "2026-09-01T15:42:00.000Z",
+                "sesion": "BE-S01"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "zona": {
+          "tipo": "celda",
+          "valor": "E4"
+        },
+        "celdas": {
+          "tension": [
+            {
+              "ejemplo": true,
+              "sesion": "SD-S01",
+              "fecha": "2026-09-12",
+              "lugar": "Salón comunal (EJEMPLO)",
+              "actores": "G2",
+              "normativo": "N2-001",
+              "marcas": [
+                "SD-S01-S03-G2-M01"
+              ],
+              "vivido": "Circuito del cacao",
+              "lectura": "tension",
+              "descripcion": "[EJEMPLO] El límite municipal corta el circuito de venta del cacao.",
+              "intensidad": "media",
+              "alcance": "extendido",
+              "decisionDiseno": "",
+              "version": "V2",
+              "zona": {
+                "tipo": "celda",
+                "valor": "E4"
+              },
+              "categorias": [
+                3
+              ],
+              "dimensiones": [
+                "sistemica"
+              ],
+              "lecturaDe": "comunitaria",
+              "id": "SD-S01-F04",
+              "creado": {
+                "por": {
+                  "codigo": "EQ-REL-1",
+                  "rol": "relator"
+                },
+                "ts": "2026-09-01T12:19:00.000Z",
+                "sesion": "SD-S01"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "zona": {
+          "tipo": "celda",
+          "valor": "G5"
+        },
+        "celdas": {
+          "tension": [
+            {
+              "ejemplo": true,
+              "sesion": "NO-S01",
+              "fecha": "2026-11-20",
+              "lugar": "Casa de la cultura (EJEMPLO)",
+              "actores": "G1",
+              "normativo": "N4-002",
+              "marcas": [
+                "NO-S01-S08-G1-M01"
+              ],
+              "vivido": "Zona de ausencia institucional",
+              "lectura": "tension",
+              "descripcion": "[EJEMPLO] La norma da por cubierta la zona; el grupo la vive como vacío.",
+              "intensidad": "alta",
+              "alcance": "localizado",
+              "decisionDiseno": "",
+              "version": "V2",
+              "zona": {
+                "tipo": "celda",
+                "valor": "G5"
+              },
+              "categorias": [
+                8
+              ],
+              "dimensiones": [
+                "mediacion"
+              ],
+              "lecturaDe": "comunitaria",
+              "id": "NO-S01-F01",
+              "creado": {
+                "por": {
+                  "codigo": "EQ-REL-1",
+                  "rol": "relator"
+                },
+                "ts": "2026-09-01T18:16:00.000Z",
+                "sesion": "NO-S01"
+              }
+            }
+          ],
+          "correspondencia": [
+            {
+              "ejemplo": true,
+              "sesion": "NO-S01",
+              "fecha": "2026-11-20",
+              "lugar": "Casa de la cultura (EJEMPLO)",
+              "actores": "G2",
+              "normativo": "N4-002",
+              "marcas": [
+                "NO-S01-S08-G2-M01"
+              ],
+              "vivido": "Presencia institucional ocasional",
+              "lectura": "correspondencia",
+              "descripcion": "[EJEMPLO] Para G2 la alcaldía sí llega a la zona, aunque de vez en cuando: coincide con lo que dice la norma. G1 la lee como choque. Se conservan las dos fichas.",
+              "intensidad": "media",
+              "alcance": "localizado",
+              "decisionDiseno": "Dejar ver en la matriz dos lecturas de la misma zona",
+              "version": "V2",
+              "zona": {
+                "tipo": "celda",
+                "valor": "G5"
+              },
+              "categorias": [
+                8
+              ],
+              "dimensiones": [
+                "mediacion"
+              ],
+              "lecturaDe": "comunitaria",
+              "id": "NO-S01-F02",
+              "creado": {
+                "por": {
+                  "codigo": "EQ-REL-1",
+                  "rol": "relator"
+                },
+                "ts": "2026-09-01T18:23:00.000Z",
+                "sesion": "NO-S01"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "zona": {
+          "tipo": "lugar",
+          "valor": "El Mirador (EJEMPLO)"
+        },
+        "celdas": {
+          "omision": [
+            {
+              "ejemplo": true,
+              "sesion": "BE-S01",
+              "fecha": "2026-10-03",
+              "lugar": "Institución educativa (EJEMPLO)",
+              "actores": "G2",
+              "normativo": null,
+              "marcas": [
+                "BE-S01-S07-G2-M01"
+              ],
+              "vivido": "Nombre propio de un cerro",
+              "lectura": "omision",
+              "descripcion": "[EJEMPLO] El cerro tiene nombre comunitario y no aparece en el mapa oficial.",
+              "intensidad": "baja",
+              "alcance": "localizado",
+              "decisionDiseno": "",
+              "version": "V2",
+              "zona": {
+                "tipo": "lugar",
+                "valor": "El Mirador (EJEMPLO)"
+              },
+              "categorias": [
+                7
+              ],
+              "dimensiones": [
+                "vivida"
+              ],
+              "lecturaDe": "comunitaria",
+              "id": "BE-S01-F02",
+              "creado": {
+                "por": {
+                  "codigo": "EQ-REL-1",
+                  "rol": "relator"
+                },
+                "ts": "2026-09-01T15:49:00.000Z",
+                "sesion": "BE-S01"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "zona": {
+          "tipo": "lugar",
+          "valor": "El Nacimiento (EJEMPLO)"
+        },
+        "celdas": {
+          "apropiacion": [
+            {
+              "ejemplo": true,
+              "sesion": "SD-S01",
+              "fecha": "2026-09-12",
+              "lugar": "Salón comunal (EJEMPLO)",
+              "actores": "G1",
+              "normativo": "N3-001",
+              "marcas": [
+                "SD-S01-S02-G1-M01"
+              ],
+              "vivido": "Nacimiento cuidado por dos veredas",
+              "lectura": "apropiacion",
+              "descripcion": "[EJEMPLO] Dentro del área protegida, las veredas mantienen un acuerdo propio de cuidado.",
+              "intensidad": "baja",
+              "alcance": "localizado",
+              "decisionDiseno": "Campo de acuerdos comunitarios en la ficha",
+              "version": "V2",
+              "zona": {
+                "tipo": "lugar",
+                "valor": "El Nacimiento (EJEMPLO)"
+              },
+              "categorias": [
+                2
+              ],
+              "dimensiones": [
+                "vivida"
+              ],
+              "lecturaDe": "comunitaria",
+              "id": "SD-S01-F03",
+              "creado": {
+                "por": {
+                  "codigo": "EQ-REL-1",
+                  "rol": "relator"
+                },
+                "ts": "2026-09-01T12:12:00.000Z",
+                "sesion": "SD-S01"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "zona": {
+          "tipo": "relacion",
+          "valor": "Poblado de ejemplo 1 → Poblado de ejemplo 2"
+        },
+        "celdas": {
+          "omision": [
+            {
+              "ejemplo": true,
+              "sesion": "SD-S01",
+              "fecha": "2026-09-12",
+              "lugar": "Salón comunal (EJEMPLO)",
+              "actores": "G2",
+              "normativo": null,
+              "marcas": [
+                "SD-S01-S01-G2-M01"
+              ],
+              "vivido": "Trocha entre poblados",
+              "lectura": "omision",
+              "descripcion": "[EJEMPLO] El camino que conecta con el municipio vecino no aparece en la cartografía.",
+              "intensidad": "media",
+              "alcance": "localizado",
+              "decisionDiseno": "Capa de caminos no oficiales",
+              "version": "V2",
+              "zona": {
+                "tipo": "relacion",
+                "valor": "Poblado de ejemplo 1 → Poblado de ejemplo 2"
+              },
+              "categorias": [
+                1
+              ],
+              "dimensiones": [
+                "sistemica"
+              ],
+              "lecturaDe": "comunitaria",
+              "id": "SD-S01-F02",
+              "creado": {
+                "por": {
+                  "codigo": "EQ-REL-1",
+                  "rol": "relator"
+                },
+                "ts": "2026-09-01T12:05:00.000Z",
+                "sesion": "SD-S01"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "variablesEmergentes": {
+    "uso": "Variables e indicadores analíticos",
+    "variables": [
+      {
+        "id": "VAR-01",
+        "nombre": "[EJEMPLO] El camino que sí usamos",
+        "definicion": "[EJEMPLO] Cuando la gente prefiere una ruta que no figura y le ahorra tiempo",
+        "evidencias": [
+          "SD-S01-F02",
+          "SD-S01-F01"
+        ],
+        "estado": {
+          "estado": "triangulada",
+          "razon": "La sostienen 3 tipos de fuente: cartografia, entrevista, documento"
+        }
+      },
+      {
+        "id": "VAR-02",
+        "nombre": "[EJEMPLO] Lo que se vende para afuera",
+        "definicion": "[EJEMPLO] Productos que salen hacia el municipio vecino",
+        "evidencias": [
+          "SD-S01-F04"
+        ],
+        "estado": {
+          "estado": "triangulada",
+          "razon": "La sostienen 2 tipos de fuente: cartografia, documento"
+        }
+      },
+      {
+        "id": "VAR-03",
+        "nombre": "[EJEMPLO] Hasta donde llega lo nuestro",
+        "definicion": "[EJEMPLO] El lugar donde la gente dice «de aquí para allá ya es otra gente»",
+        "evidencias": [
+          "BE-S01-F01"
+        ],
+        "estado": {
+          "estado": "triangulada",
+          "razon": "La sostienen 2 tipos de fuente: cartografia, documento"
+        }
+      },
+      {
+        "id": "VAR-04",
+        "nombre": "[EJEMPLO] Los nombres de aquí",
+        "definicion": "[EJEMPLO] Lugares que tienen nombre en la boca de la gente y no en el papel",
+        "evidencias": [
+          "BE-S01-F02"
+        ],
+        "estado": {
+          "estado": "nombrada",
+          "razon": "Tiene una ficha y su nombre comunitario"
+        }
+      },
+      {
+        "id": "VAR-05",
+        "nombre": "[EJEMPLO] Hasta donde llega la alcaldía",
+        "definicion": "[EJEMPLO] Zonas donde la gente dice que la institución no viene o viene poco",
+        "evidencias": [
+          "NO-S01-F01",
+          "NO-S01-F02"
+        ],
+        "estado": {
+          "estado": "en disputa",
+          "razon": "Sus fichas leen distinto la misma zona: el desacuerdo se conserva"
+        }
+      }
+    ]
+  },
+  "estadoHipotesis": {
+    "uso": "Decisiones de rediseño",
+    "hipotesis": [
+      {
+        "n": 1,
+        "conjetura": "Dibujar antes de ver la capa oficial produce un mapa vivido más propio",
+        "refutacion": "El grupo pide ver el mapa oficial para poder empezar",
+        "v2": "Orden del taller; tipo de mapa base",
+        "estado": "abierta",
+        "nota": "",
+        "evidencias": []
+      },
+      {
+        "n": 2,
+        "conjetura": "Las cuatro lecturas bastan para clasificar los quiebres",
+        "refutacion": "Aparecen quiebres que el grupo no logra ubicar en ninguna",
+        "v2": "Tipología de lecturas",
+        "estado": "abierta",
+        "nota": "",
+        "evidencias": [
+          "FAL-002"
+        ]
+      },
+      {
+        "n": 3,
+        "conjetura": "Las diez categorías cubren lo que la comunidad quiere decir",
+        "refutacion": "Uso frecuente de «otra» o temas recurrentes sin categoría",
+        "v2": "Sistema de categorías",
+        "estado": "abierta",
+        "nota": "",
+        "evidencias": [
+          "FAL-001",
+          "APO-001"
+        ]
+      },
+      {
+        "n": 4,
+        "conjetura": "Una dimensión por sesión evita la saturación",
+        "refutacion": "Sesiones que no alcanzan o participantes que se retiran",
+        "v2": "Duración y agrupación de categorías",
+        "estado": "abierta",
+        "nota": "",
+        "evidencias": [
+          "FAL-003"
+        ]
+      },
+      {
+        "n": 5,
+        "conjetura": "La comunidad puede nombrar las variables en la misma sesión",
+        "refutacion": "El grupo describe pero no nombra, o delega el nombre en el equipo",
+        "v2": "Momento y forma de nombrar",
+        "estado": "abierta",
+        "nota": "",
+        "evidencias": []
+      },
+      {
+        "n": 6,
+        "conjetura": "El papel primero conserva la autoría del trazo",
+        "refutacion": "El grupo pide dibujar directamente en pantalla",
+        "v2": "Modo de captura",
+        "estado": "abierta",
+        "nota": "",
+        "evidencias": []
+      },
+      {
+        "n": 7,
+        "conjetura": "El mismo material es legible para comunidad e institución",
+        "refutacion": "Las instituciones no reconocen los quiebres o piden otro formato",
+        "v2": "Vista institucional",
+        "estado": "abierta",
+        "nota": "",
+        "evidencias": [
+          "DEC-001"
+        ]
+      },
+      {
+        "n": 8,
+        "conjetura": "Mostrar la norma como capa con autor no se percibe como toma de partido",
+        "refutacion": "Algún sector lee el dispositivo como argumento de una de las partes",
+        "v2": "Presentación de la capa normativa; protocolo de presentación",
+        "estado": "abierta",
+        "nota": "",
+        "evidencias": []
+      }
+    ]
+  },
+  "bitacoraFallas": {
+    "uso": "Lista de cambios trazables",
+    "fallas": [
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "tipoFalla": "no se entendió",
+        "que": "[EJEMPLO] El grupo no entendió la pregunta 5 de la categoría 1 a la primera.",
+        "pantalla": "Dibujo",
+        "hipotesis": 3,
+        "id": "FAL-001",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T12:54:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "sesion": "BE-S01",
+        "tipoFalla": "sin lectura",
+        "que": "El grupo no logró ubicar el quiebre BE-S01-F03 en ninguna de las cuatro lecturas.",
+        "hipotesis": 2,
+        "ficha": "BE-S01-F03",
+        "id": "FAL-002",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T15:56:00.000Z",
+          "sesion": "BE-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "NO-S01",
+        "tipoFalla": "tiempo",
+        "que": "[EJEMPLO] La categoría 9 quedó corta de tiempo; el grupo pidió seguir otro día.",
+        "pantalla": "Dibujo",
+        "hipotesis": 4,
+        "id": "FAL-003",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T18:51:00.000Z",
+          "sesion": "NO-S01"
+        }
+      }
+    ],
+    "pedidosDelGrupo": [
+      {
+        "ejemplo": true,
+        "sesion": "BE-S01",
+        "tipoAporte": "pregunta añadida",
+        "texto": "[EJEMPLO] ¿Qué lugares compartimos con la gente del otro lado?",
+        "categoria": 4,
+        "hipotesis": 3,
+        "id": "APO-001",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T16:17:00.000Z",
+          "sesion": "BE-S01"
+        }
+      }
+    ],
+    "cambiosAlInstrumento": [
+      {
+        "sesion": "SD-S01",
+        "cambios": "[EJEMPLO] Preguntar por el tiempo en la misma marca."
+      },
+      {
+        "sesion": "BE-S01",
+        "cambios": "[EJEMPLO] Añadir pregunta sobre lugares compartidos."
+      },
+      {
+        "sesion": "NO-S01",
+        "cambios": "[EJEMPLO] Dar más tiempo a la categoría 9."
+      }
+    ]
+  },
+  "indiceDeAsimetria": {
+    "uso": "Variable cuantitativa del diagnóstico",
+    "formula": "Mediana hacia la cabecera de Samaná dividida por la mediana hacia Norcasia, por localidad, servicio, época y origen del dato (docs/07-accesibilidad.md)",
+    "indice": [
+      {
+        "localidad": "SD",
+        "sesion": "SD-S01",
+        "grupo": "G2",
+        "ejemplo": true,
+        "servicio": "Mercado",
+        "epoca": "seca",
+        "origenDato": "declarado",
+        "tSamana": null,
+        "tNorcasia": 45,
+        "cSamana": null,
+        "cNorcasia": 12000,
+        "asimetriaTiempo": null,
+        "asimetriaCosto": null,
+        "registros": [
+          "ACC-005"
+        ],
+        "nSamana": 0,
+        "nNorcasia": 1
+      },
+      {
+        "localidad": "SD",
+        "sesion": "SD-S01",
+        "grupo": "G1",
+        "ejemplo": true,
+        "servicio": "Salud",
+        "epoca": "lluvias",
+        "origenDato": "declarado",
+        "tSamana": 280,
+        "tNorcasia": null,
+        "cSamana": 60000,
+        "cNorcasia": null,
+        "asimetriaTiempo": null,
+        "asimetriaCosto": null,
+        "registros": [
+          "ACC-003"
+        ],
+        "nSamana": 1,
+        "nNorcasia": 0
+      },
+      {
+        "localidad": "SD",
+        "sesion": "SD-S01",
+        "grupo": "G1",
+        "ejemplo": true,
+        "servicio": "Salud",
+        "epoca": "seca",
+        "origenDato": "declarado",
+        "tSamana": 200,
+        "tNorcasia": 40,
+        "cSamana": 50000,
+        "cNorcasia": 10000,
+        "asimetriaTiempo": 5,
+        "asimetriaCosto": 5,
+        "registros": [
+          "ACC-001",
+          "ACC-002"
+        ],
+        "nSamana": 1,
+        "nNorcasia": 1
+      },
+      {
+        "localidad": "SD",
+        "sesion": "SD-S01",
+        "grupo": "G2",
+        "ejemplo": true,
+        "servicio": "Trámites",
+        "epoca": "seca",
+        "origenDato": "declarado",
+        "tSamana": 210,
+        "tNorcasia": null,
+        "cSamana": 50000,
+        "cNorcasia": null,
+        "asimetriaTiempo": null,
+        "asimetriaCosto": null,
+        "registros": [
+          "ACC-004"
+        ],
+        "nSamana": 1,
+        "nNorcasia": 0
+      }
+    ],
+    "registros": [
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "localidad": "SD",
+        "servicio": "Salud",
+        "destino": "Cabecera de Samaná",
+        "minutos": 200,
+        "costo": 50000,
+        "medio": "Transporte público",
+        "frecuencia": 2,
+        "epoca": "seca",
+        "origenDato": "declarado",
+        "grupo": "G1",
+        "id": "ACC-001",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T13:08:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "localidad": "SD",
+        "servicio": "Salud",
+        "destino": "Norcasia",
+        "minutos": 40,
+        "costo": 10000,
+        "medio": "Moto",
+        "frecuencia": 4,
+        "epoca": "seca",
+        "origenDato": "declarado",
+        "grupo": "G1",
+        "id": "ACC-002",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T13:15:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "localidad": "SD",
+        "servicio": "Salud",
+        "destino": "Cabecera de Samaná",
+        "minutos": 280,
+        "costo": 60000,
+        "medio": "Transporte público",
+        "frecuencia": 1,
+        "epoca": "lluvias",
+        "origenDato": "declarado",
+        "grupo": "G1",
+        "id": "ACC-003",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T13:22:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "localidad": "SD",
+        "servicio": "Trámites",
+        "destino": "Cabecera de Samaná",
+        "minutos": 210,
+        "costo": 50000,
+        "medio": "Transporte público",
+        "frecuencia": 1,
+        "epoca": "seca",
+        "origenDato": "declarado",
+        "grupo": "G2",
+        "id": "ACC-004",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T13:29:00.000Z",
+          "sesion": "SD-S01"
+        }
+      },
+      {
+        "ejemplo": true,
+        "sesion": "SD-S01",
+        "localidad": "SD",
+        "servicio": "Mercado",
+        "destino": "Norcasia",
+        "minutos": 45,
+        "costo": 12000,
+        "medio": "Moto",
+        "frecuencia": 6,
+        "epoca": "seca",
+        "origenDato": "declarado",
+        "grupo": "G2",
+        "id": "ACC-005",
+        "creado": {
+          "por": {
+            "codigo": "EQ-REL-1",
+            "rol": "relator"
+          },
+          "ts": "2026-09-01T13:36:00.000Z",
+          "sesion": "SD-S01"
+        }
+      }
+    ]
+  },
+  "cadenas": [
+    {
+      "decision": "DEC-001",
+      "sesion": "SD-S01",
+      "hipotesis": 7,
+      "hallazgo": "[EJEMPLO] El tiempo real al servicio duplica el de la vía oficial",
+      "evidencia": [
+        {
+          "id": "SD-S01-F01",
+          "tipo": "ficha",
+          "existe": true,
+          "sesion": "SD-S01",
+          "marcas": [
+            {
+              "id": "SD-S01-S01-G1-M01",
+              "lamina": "SD-S01-S01-G1",
+              "sesion": "SD-S01"
+            }
+          ],
+          "normativo": "N4-001",
+          "lectura": "tension"
+        },
+        {
+          "id": "SD-S01-S01-G1-M01",
+          "tipo": "marca",
+          "existe": true,
+          "sesion": "SD-S01",
+          "lamina": "SD-S01-S01-G1"
+        }
+      ],
+      "decisionTomada": "Pedir tiempo y medio en la misma marca de ruta",
+      "cambio": "Campo de tiempo en marcas de línea (S01)",
+      "version": "V2",
+      "nuevaPrueba": null,
+      "completa": true
+    }
+  ]
+}
