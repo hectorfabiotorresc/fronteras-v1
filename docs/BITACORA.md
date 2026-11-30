@@ -332,3 +332,15 @@ Un agente que no participó en la construcción auditó la versión 0.5.0. El in
 - 63 pruebas pasan.
 - En el navegador: los dos conjuntos se cargaron (55 elementos); la mesa dibujó los límites municipales sobre el mapa base y las 53 veredas en 42 ms; el kit listó la lámina normativa con sus fuentes.
 - **No se verificó** ningún límite contra el expediente: por eso todos dicen POR VERIFICAR.
+
+## 2026-11-30 · Prototipo subido a GitHub (pedido del investigador: «Entregar el prototipo subido a GitHub»)
+
+- **Dónde:** https://github.com/hectorfabiotorresc/fronteras-v1 · repositorio **privado** · rama `main`.
+- **Qué se subió:** el código, los documentos, las pruebas, los tres mapas de la tesis, el mapa base y los límites descargados. 77 archivos.
+- **Qué no se subió:** los paquetes `.zip` de `entrega/`, la configuración local del asistente y las copias `._` que crea el disco externo.
+- **Decisiones:**
+  - Privado por defecto: trae mapas de la tesis sin fuente verificada y documentos de trabajo. Hacerlo público es decisión del investigador.
+  - Los commits van firmados con la dirección «noreply» de GitHub, no con un correo personal.
+  - La integración continua no quedó activa: la credencial guardada en este equipo no tiene el permiso `workflow`. La plantilla está en `docs/integracion-continua/pruebas.yml`.
+- **Verificación:** se clonó el repositorio en una carpeta limpia y las pruebas pasaron (62 pasan y 1 se omite, porque el documento de categorías no viaja con el código).
+- **Pendiente:** publicar la plataforma en una dirección HTTPS para instalarla en las tabletas. GitHub Pages lo permite, pero exige repositorio público o un plan de pago.
