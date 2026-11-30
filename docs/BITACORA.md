@@ -344,3 +344,18 @@ Un agente que no participó en la construcción auditó la versión 0.5.0. El in
   - La integración continua no quedó activa: la credencial guardada en este equipo no tiene el permiso `workflow`. La plantilla está en `docs/integracion-continua/pruebas.yml`.
 - **Verificación:** se clonó el repositorio en una carpeta limpia y las pruebas pasaron (62 pasan y 1 se omite, porque el documento de categorías no viaja con el código).
 - **Pendiente:** publicar la plataforma en una dirección HTTPS para instalarla en las tabletas. GitHub Pages lo permite, pero exige repositorio público o un plan de pago.
+
+## 2026-11-30 · Página de prueba publicada (pedido del investigador: «Publicar con página para probarlo»)
+
+- **Dónde:** https://claude.ai/artifact/7f48BDYwTG8rciKjoTkirp · página **privada**: la abre solo su dueño y quien él invite desde el menú Compartir.
+- **Qué es:** la misma plataforma, con otra entrada (`publicar/pagina-de-prueba.html`). No cambia nada del código de la plataforma.
+- **Decisión:** se publicó como página privada y no en GitHub Pages, porque el investigador pidió dejar el repositorio privado.
+- **Lo que ahí no funciona**, por límites del visor:
+  - no descarga archivos (copias, exportaciones, imágenes);
+  - no imprime el kit;
+  - no graba audio ni toma fotos con la cámara;
+  - no muestra cuadros de confirmación: las acciones se confirman solas y la página lo avisa;
+  - no deja escribir en cuadros emergentes (añadir una pregunta, comentar, anotar la nueva prueba);
+  - no guarda la aplicación para usarla sin conexión.
+- **Los datos** quedan en el navegador de quien la abre. Sirve para probar, no para campo.
+- **Verificación:** la entrada se probó en local, envuelta como la envuelve el visor: arrancó, mostró el mapa base y activó el plano real. **No se pudo comprobar dentro de claude.ai:** el navegador integrado no abre ese sitio.
